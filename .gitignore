@@ -1,0 +1,10 @@
+*.img
+*.iso
+*.vdi
+*.ova
+*.tar.*
+*.tar.xz
+*.tar.gz
+sources/
+dist/
+*.log
