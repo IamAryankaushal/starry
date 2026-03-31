@@ -5,7 +5,7 @@ inspired by Van Gogh's Starry Night.
 
 ## Progress
 - [x] Host environment verified
-- [ ] Partitioning and sources
+- [x] Partitioning and sources
 - [ ] Cross-compilation toolchain
 - [ ] Core system packages
 - [ ] Kernel compilation
